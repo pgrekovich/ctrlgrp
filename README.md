@@ -90,7 +90,7 @@ so look in its overflow first. Kill the item entirely with
 ## Hacking
 
 ```bash
-make test   # unit tests for the pure logic
+make test   # unit tests for the pure logic, needs Xcode
 make run    # build the bundle, run in the foreground
 log stream --predicate 'subsystem == "com.pgrekovich.ctrlgrp"' --level info
 ```
